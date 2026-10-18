@@ -50,6 +50,6 @@ export const publications = [
     abstract:
       "Approaches to language placement and proficiency testing in universities.",
     tags: ["Language Assessment"],
-    demo: true,
+    demo: false,
   },
 ];
